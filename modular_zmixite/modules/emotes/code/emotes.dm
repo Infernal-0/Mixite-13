@@ -3,6 +3,7 @@
 	key_third_person = "huffs"
 	message = "huffs!"
 
+
 /datum/emote/living/tail_thump
 	key = "tailthump"
 	key_third_person = "tailthumps"
@@ -17,6 +18,17 @@
 		return FALSE
 	return ..()
 
+/datum/emote/living/carbon/human/vomit
+	key = "vomit"
+	key_third_person = "vomits"
+	message = "throws up!"
+	emote_type = EMOTE_VISIBLE
+
+/datum/emote/living/carbon/human/vomit/run_emote(mob/user, params, type_override, intentional)
+	var/mob/living/carbon/carbon = user
+	if(!istype(user))
+		return
+	carbon.vomit(vomit_flags = (MOB_VOMIT_MESSAGE | MOB_VOMIT_HARM | MOB_VOMIT_STUN | MOB_VOMIT_FORCE))
 
 /datum/emote/living/squeal
 	key = "squeal"
