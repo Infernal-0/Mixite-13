@@ -21,7 +21,7 @@ fi
 cp _maps/map_jsons/$MAP.json ci_test/data/next_map.json
 
 cd ci_test
-RUST_BACKTRACE=1 # M13 EDIT ADDITION
+export RUST_BACKTRACE=1 # M13 EDIT ADDITION
 DreamDaemon tgstation.dmb -close -trusted -verbose -params "log-directory=ci"
 
 cd ..
