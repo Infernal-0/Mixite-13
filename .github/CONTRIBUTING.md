@@ -388,16 +388,16 @@ Just because something isn't on this list doesn't mean that it's acceptable. Use
 
 ## Generative AI Use
 
-Generative AI is permitted in contributions, though its use is generally discouraged for anything beyond minor assistance.
+Generative AI is permitted in contributions only as a limited supplementary tool. Heavy reliance on AI is strongly discouraged, and pull requests that are heavily AI-assisted may be closed.
 
 AI has become an unavoidable reality in modern software development, from OS kernels to the BYOND engine itself, and refusing to acknowledge it as a tool is impractical. However, LLMs are fundamentally prone to losing context and hallucinating when navigating a codebase of SS13's sheer size and niche BYOND architecture. Even frontier models struggle with understanding systems here, and relying too heavily on them often leads to sloppy, unmaintainable code.
 
-Treat AI strictly as a supplementary tool, not a replacement for understanding the codebase:
+Every contributor must follow these rules without exception:
 
-- **You are 100% responsible for your code.** If you submit AI-assisted code, you must thoroughly read, test, and understand every line of it before opening a PR.
+- **You are 100% responsible for your code.** You must read, test, and understand every line you submit before opening a PR.
 - **No blind vibecoding or AI slop.** PRs that are clearly unreviewed LLM outputs, fail to compile, or introduce architectural bugs because the author didn't understand what the AI generated may be closed immediately.
 - **Pull request descriptions and reviews must be written by you.** Do not paste raw AI-generated walls of text for your PR justifications, issue reports, or review comments.
-- **Disclose AI usage in your PR.** If you used generative AI to write or significantly assist with any part of your code, note which parts were AI-assisted in your pull request description so reviewers know to scrutinize those sections more closely.
+- **Disclose AI assistance clearly.** If generative AI shaped any part of your PR, state what parts were AI-assisted in the PR description so reviewers know where to look closely. Undisclosed AI use may result in immediate closure and a potential block from contributing.
 
 ## A word on Git
 
