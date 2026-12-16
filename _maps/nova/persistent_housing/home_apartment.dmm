@@ -248,7 +248,6 @@
 /area/misc/player_home)
 "wh" = (
 /obj/structure/table/wood,
-/obj/item/serviette_pack,
 /obj/effect/turf_decal/siding/wood{
 	dir = 9
 	},
