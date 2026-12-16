@@ -86,8 +86,10 @@ GLOBAL_LIST_INIT(emergency_node_drop_sites, list(
 
 GLOBAL_DATUM_INIT(emergency_node_dispatch, /datum/emergency_node_dispatch, new)
 
+/* // M13 EDIT REMOVAL START - Getting the SM going isn't hard.
 GAME_VERB_DESC(/mob/living, request_emergency_power, "Request Emergency Power", "Ask for an emergency energy node when nobody is available to run the engine.", "IC")
 	GLOB.emergency_node_dispatch.submit_request(src)
+*/ // M13 EDIT REMOVAL END
 
 /// Tracks the round's node request from the player verb through admin review to the drop.
 /datum/emergency_node_dispatch
