@@ -233,6 +233,8 @@ aux*.dll
 libaux*.so
 *.pdb
 
+!/*auxmos*.*
+
 # byond-tracy, we intentionally do not ship this and do not want to maintain it
 # https://github.com/mafemergency/byond-tracy/
 prof.dll
