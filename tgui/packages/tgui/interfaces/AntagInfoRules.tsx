@@ -12,6 +12,21 @@ type Info = {
 export const Rules = (props) => {
   const { data } = useBackend<Info>();
   const { antag_name } = data;
+  // M13 EDIT ADDITION START
+  return (
+    <Stack vertical>
+      <Stack.Item bold>Special Rules:</Stack.Item>
+      <Stack.Item>
+        {
+          <a href="https://wiki.luastation.org/en/mixite13/rules#cr-8-antagonists">
+            Genneral Antagonist Rules.
+          </a>
+        }
+      </Stack.Item>
+    </Stack>
+  );
+  // M13 EDIT ADDITION END
+  /* // M13 EDIT REMOVAL START
   switch (antag_name) {
     case 'Abductor Agent':
     case 'Abductor Scientist':
@@ -263,4 +278,5 @@ export const Rules = (props) => {
         </Stack>
       );
   }
+  */ // M13 EDIT REMOVAL END
 };
