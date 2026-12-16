@@ -120,7 +120,7 @@
 		target.gib(DROP_ALL_REMAINS)
 		return
 
-	target.apply_damage(squash_damage_final, BRUTE, spread_damage = TRUE)
+	target.apply_damage(squash_damage_final, BRUTE, damage_flags = DAMAGE_SPREAD)
 	var/obj/item/bodypart/chest/chest_reference = target.get_bodypart(BODY_ZONE_CHEST)
 	if(istype(chest_reference, /obj/item/bodypart/chest/robot))
 		playsound(parent,'sound/effects/wounds/crack2.ogg',90)
