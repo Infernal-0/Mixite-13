@@ -8,6 +8,9 @@
 			"preLaunchTask": "Build All",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamdaemon",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": ["CBT"]
 		},
 		{
@@ -17,6 +20,9 @@
 			"preLaunchTask": "Build All (low memory mode)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamdaemon",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"SKIP_LAVALAND",
@@ -31,6 +37,9 @@
 			"preLaunchTask": "Build All (absolute minimum)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamdaemon",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"SKIP_LAVALAND",
@@ -47,6 +56,9 @@
 			"preLaunchTask": "Build All (testing)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamdaemon",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"TESTING",
@@ -62,6 +74,9 @@
 			"preLaunchTask": "Build All (testing + low memory mode)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamdaemon",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"SKIP_LAVALAND",
@@ -80,6 +95,9 @@
 			"preLaunchTask": "Build All (map testing)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamdaemon",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": ["CBT", "TESTING", "MAP_TEST"]
 		},
 		{
@@ -89,6 +107,9 @@
 			"preLaunchTask": "Build All",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamseeker",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": ["CBT"]
 		},
 		{
@@ -98,6 +119,9 @@
 			"preLaunchTask": "Build All (low memory mode)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamseeker",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"SKIP_LAVALAND",
@@ -112,6 +136,9 @@
 			"preLaunchTask": "Build All (absolute minimum)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamseeker",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"SKIP_LAVALAND",
@@ -128,6 +155,9 @@
 			"preLaunchTask": "Build All (testing)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamseeker",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"TESTING",
@@ -143,6 +173,9 @@
 			"preLaunchTask": "Build All (testing + low memory mode)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamseeker",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": [
 				"CBT",
 				"SKIP_LAVALAND",
@@ -161,6 +194,9 @@
 			"preLaunchTask": "Build All (map testing)",
 			"dmb": "${workspaceFolder}/${command:dreammaker.getFilenameDmb}",
 			"server": "dreamseeker",
+			"env": {
+				"RUST_BACKTRACE": "1"
+			},
 			"defines": ["CBT", "TESTING", "MAP_TEST"]
 		},
 		{

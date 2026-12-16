@@ -27,11 +27,11 @@ fi
 mkdir -p \
 		$1/modular_nova \
 		$1/modular_nova/modules/GAGS/json_configs \
-		$1/modular_nova/modules/GAGS/nsfw/json_configs
+		# $1/modular_nova/modules/GAGS/nsfw/json_configs # M13 REMOVAL
 
 find modular_nova/ -name \*.dmi -exec cp --parents {} $1 \;
 find modular_nova/modules/GAGS/json_configs -name \*.json -exec cp --parents {} $1 \;
-find modular_nova/modules/GAGS/nsfw/json_configs -name \*.json -exec cp --parents {} $1 \;
+# find modular_nova/modules/GAGS/nsfw/json_configs -name \*.json -exec cp --parents {} $1 \; # M13 REMOVAL
 # NOVA EDIT ADDITION END
 
 # MIXITE EDIT START
