@@ -1,17 +1,17 @@
-/datum/design/leftarm/New()
-	category += list(SPECIES_ARACHNID)
+/datum/design/bodypart/leftarm/New()
+	category += list(SPECIES_SNAIL, SPECIES_ARACHNID, SPECIES_HYDRAKIN)
 	return ..()
 
-/datum/design/rightarm/New()
-	category += list(SPECIES_ARACHNID)
+/datum/design/bodypart/rightarm/New()
+	category += list(SPECIES_SNAIL, SPECIES_ARACHNID, SPECIES_HYDRAKIN)
 	return ..()
 
-/datum/design/leftleg/New()
-	category += list(SPECIES_ARACHNID)
+/datum/design/bodypart/leftleg/New()
+	category += list(SPECIES_SNAIL, SPECIES_ARACHNID, SPECIES_HYDRAKIN)
 	return ..()
 
-/datum/design/rightleg/New()
-	category += list(SPECIES_ARACHNID)
+/datum/design/bodypart/rightleg/New()
+	category += list(SPECIES_SNAIL, SPECIES_ARACHNID, SPECIES_HYDRAKIN)
 	return ..()
 
 /datum/design/tongue/arachnid
@@ -77,22 +77,6 @@
 	name = "Arachnid Organ Design Disk"
 	desc = "Contains designs for arachnid organs for the limbgrower - Arachnid heart, liver, tongue, silk gland, appendages, chelicerae and eyes."
 	build_path = /obj/item/disk/design_disk/limbs/arachnid
-
-/datum/design/leftarm/New()
-	category += list(SPECIES_HYDRAKIN)
-	return ..()
-
-/datum/design/rightarm/New()
-	category += list(SPECIES_HYDRAKIN)
-	return ..()
-
-/datum/design/leftleg/New()
-	category += list(SPECIES_HYDRAKIN)
-	return ..()
-
-/datum/design/rightleg/New()
-	category += list(SPECIES_HYDRAKIN)
-	return ..()
 
 /datum/design/tongue/hydrakin
 	name = "Hydrakin Tongue"
