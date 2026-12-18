@@ -298,12 +298,7 @@ GLOBAL_DATUM(main_supermatter_engine, /obj/machinery/power/supermatter_crystal)
 
 	// PART 2: GAS PROCESSING
 	var/datum/gas_mixture/env = local_turf.return_air()
-	/* // M13 EDIT START - ZAUXMOS - ORIGINAL
 	absorbed_gasmix = env?.remove_ratio(absorption_ratio) || new()
-	*/
-	var/absorption_amount = env ? absorption_ratio * env.total_moles() : 0
-	absorbed_gasmix = absorption_amount > 0 ? (env.remove(absorption_amount) || new()) : new()
-	// M13 EDIT END
 	absorbed_gasmix.set_volume((env?.volume || CELL_VOLUME) * absorption_ratio) // To match the pressure. // M13 EDIT - ZAUXMOS - ORIGINAL: absorbed_gasmix.volume = (env?.volume || CELL_VOLUME) * absorption_ratio // To match the pressure.
 	calculate_gases()
 	// Extra effects should always fire after the compositions are all finished

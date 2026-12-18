@@ -10096,4 +10096,5 @@
 #include "modular_zmixite\modules\zauxmos\code\machines\airalarm.dm"
 #include "modular_zmixite\modules\zauxmos\code\machines\crystallizer.dm"
 #include "modular_zmixite\modules\zauxmos\code\machines\firedoor.dm"
+#include "modular_zmixite\modules\zauxmos\code\machines\vent_pump.dm"
 // END_INCLUDE
