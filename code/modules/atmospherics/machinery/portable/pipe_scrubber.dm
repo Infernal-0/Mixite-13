@@ -90,15 +90,12 @@
 	if(!filtering)
 		return
 
-	filtered.set_temperature(filtering.temperature) // M13 EDIT - ZAUXMOS - ORIGINAL: filtered.temperature = filtering.temperature
-	for(var/gas in filtering.get_gases() & scrubbing)
+	filtered.temperature = filtering.temperature
+	for(var/gas in filtering.moles & scrubbing)
 		filtered.add_gas(gas)
 
-		// M13 EDIT ADDITION START
-		var/gas_moles = filtering.get_moles(gas)
-		filtered.set_moles(gas, gas_moles) // Shuffle the "bad" gasses to the filtered mixture.
-		filtering.set_moles(gas, 0)
-		// M13 EDIT ADDITION END
+		filtered.moles[gas] = filtering.moles[gas] // Shuffle the "bad" gasses to the filtered mixture.
+		filtering.moles[gas] = 0
 	filtering.garbage_collect() // Now that the gasses are set to 0, clean up the mixture.
 
 	internal_tank.air_contents.merge(filtered) // Store filtered out gasses.

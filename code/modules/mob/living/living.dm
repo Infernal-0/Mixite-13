@@ -1181,7 +1181,7 @@ GAME_VERB_PROC(/mob/living, mob_sleep, "Sleep", null)
 
 	var/list/turfs_to_check = list()
 
-	if(has_limbs) // M13 EDIT - ZAUXMOS - ORIGINAL: if(!has_limbs)
+	if(!has_limbs)
 		var/turf/T = get_step(src, angle2dir(dir2angle(direction)+90))
 		if (T)
 			turfs_to_check += T
@@ -2818,10 +2818,6 @@ GLOBAL_LIST_EMPTY(fire_appearances)
 
 //Used specifically for the clown box suicide act
 /mob/living/carbon/human/will_escape_storage()
-	// M13 EDIT ADDITION START
-	if(HAS_TRAIT(src, TRAIT_UNDERSIZED))
-		return FALSE
-	// M13 EDIT ADDITION END
 	return TRUE
 
 /// Changes the value of the [living/body_position] variable. Call this before set_lying_angle()
@@ -2836,7 +2832,7 @@ GLOBAL_LIST_EMPTY(fire_appearances)
 	if(new_value == LYING_DOWN) // From standing to lying down.
 		//NOVA EDIT ADDITION BEGIN - SOUNDS
 		if(has_gravity())
-			playsound(src, /datum/sound_effect/bodyfall, 50, TRUE) // M13 EDIT - ZAUXMOS - ORIGINAL: playsound(src, "bodyfall", 50, TRUE)
+			playsound(src, "bodyfall", 50, TRUE)
 		//NOVA EDIT END
 		on_lying_down()
 	else // From lying down to standing up.

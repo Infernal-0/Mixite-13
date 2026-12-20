@@ -264,9 +264,7 @@ GLOBAL_LIST_EMPTY_TYPED(air_alarms, /obj/machinery/airalarm)
 
 	var/datum/gas_mixture/environment = get_enviroment()
 	var/total_moles = environment.total_moles()
-	if(total_moles)
-		environment.refresh_mirror()
-	var/temp = total_moles ? environment.temperature : TCMB // M13 EDIT - ZAUXMOS - ORIGINAL: var/temp = environment.temperature
+	var/temp = environment.temperature
 	var/pressure = environment.return_pressure()
 
 	data["envData"] = list()
@@ -589,9 +587,7 @@ GLOBAL_LIST_EMPTY_TYPED(air_alarms, /obj/machinery/airalarm)
 
 	var/total_moles = environment.total_moles()
 	var/pressure = environment.return_pressure()
-	if(total_moles)
-		environment.refresh_mirror()
-	var/temp = total_moles ? environment.temperature : TCMB // M13 EDIT - ZAUXMOS - ORIGINAL: var/temp = environment.temperature
+	var/temp = environment.return_temperature()
 
 	danger_level = max(danger_level, tlv_collection["pressure"].check_value(pressure))
 	danger_level = max(danger_level, tlv_collection["temperature"].check_value(temp))
@@ -603,8 +599,6 @@ GLOBAL_LIST_EMPTY_TYPED(air_alarms, /obj/machinery/airalarm)
 
 	if(danger_level)
 		alarm_manager.send_alarm(ALARM_ATMOS)
-		if(old_danger != danger_level)
-			update_firelocks()
 		var/is_high_pressure = tlv_collection["pressure"].hazard_max != TLV_VALUE_IGNORE && pressure >= tlv_collection["pressure"].hazard_max
 		var/is_high_temp = tlv_collection["temperature"].hazard_max != TLV_VALUE_IGNORE && temp >= tlv_collection["temperature"].hazard_max
 		var/is_low_pressure = tlv_collection["pressure"].hazard_min != TLV_VALUE_IGNORE && pressure <= tlv_collection["pressure"].hazard_min
@@ -639,8 +633,6 @@ GLOBAL_LIST_EMPTY_TYPED(air_alarms, /obj/machinery/airalarm)
 
 	else
 		alarm_manager.clear_alarm(ALARM_ATMOS)
-		if(old_danger != danger_level)
-			update_firelocks()
 		warning_message = null
 
 	if(old_danger != danger_level || old_area_danger != area_danger)

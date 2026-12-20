@@ -80,8 +80,6 @@
 		return FALSE
 	var/datum/gas_mixture/merger = new
 	merger.assert_gas(spawn_id)
-	// M13 EDIT ADDITION START - ZAUXMOS
-	merger.set_moles(spawn_id, spawn_mol)
-	merger.set_temperature(spawn_temp)
-	// M13 EDIT ADDITION END
+	merger.moles[spawn_id] = spawn_mol
+	merger.temperature = spawn_temp
 	our_open_turf.assume_air(merger)
