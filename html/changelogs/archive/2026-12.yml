@@ -141,3 +141,6 @@
   - code_imp: Set up GAGS.
   - rscadd: Rooms instantly decompress when spaced now, throwing objects in the room.
   - rscadd: Visible space wind.
+2026-12-20:
+  misleadingname:
+  - rscdel: Restore fartmos with LINDA again
