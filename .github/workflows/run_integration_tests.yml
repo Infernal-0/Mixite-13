@@ -68,7 +68,6 @@ jobs:
         - name: Restore or install BYOND
           uses: ./.github/actions/restore_or_install_byond
 
-        # M13 EDIT ADDITION START
         - name: Install rust-g
           run: |
             bash tools/ci/install_rust_g.sh
