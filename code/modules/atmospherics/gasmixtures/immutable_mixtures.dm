@@ -2,22 +2,12 @@
 //it can be changed, but any changes will ultimately be undone before they can have any effect
 
 /datum/gas_mixture/immutable
-	var/initial_temperature = 0 // M13 EDIT - ZAUXMOS - ORIGINAL: var/initial_temperature
+	var/initial_temperature
 	gc_share = TRUE
 
 /datum/gas_mixture/immutable/New()
 	..()
 	garbage_collect()
-// M13 EDIT ADDITION START
-// auxmos uses immutability to identify vacuum/space.
-	if(initial_temperature)
-		set_temperature(initial_temperature)
-	mark_immutable()
-
-/datum/gas_mixture/immutable/space/New()
-	..()
-	set_min_heat_capacity(HEAT_CAPACITY_VACUUM)
-// M13 EDIT ADDITION END
 
 /datum/gas_mixture/immutable/garbage_collect()
 	temperature = temperature_archived = initial_temperature
@@ -32,7 +22,7 @@
 
 /datum/gas_mixture/immutable/share(datum/gas_mixture/sharer, our_coeff, sharer_coeff)
 	. = ..()
-	sharer.set_temperature(initial_temperature) // M13 EDIT - ZAUXMOS - ORIGINAL: sharer.temperature = initial_temperature
+	sharer.temperature = initial_temperature
 	garbage_collect()
 
 /datum/gas_mixture/immutable/react()
