@@ -46,8 +46,8 @@
 		BODY_ZONE_R_LEG = /obj/item/bodypart/leg/right/synth,
 	)
 	digitigrade_customization = DIGITIGRADE_OPTIONAL
-	coldmod = 1 //M13 change
-	heatmod = 1 //M13 change
+	coldmod = 1 //M13 edit
+	heatmod = 1 //M13 edit
 	siemens_coeff = 1 // Puts you in deep crit and near death but not outright dead
 	/// The innate action that synths get, if they've got a screen selected on species being set.
 	var/datum/action/innate/monitor_change/screen
