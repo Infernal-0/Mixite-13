@@ -5,7 +5,7 @@
 	inherent_traits = list(
 		TRAIT_CAN_STRIP,
 		TRAIT_ADVANCEDTOOLUSER,
-		TRAIT_RADIMMUNE,
+		TRAIT_UNBOTHERED_BY_RADIATION, //M13 change
 		TRAIT_NOBREATH,
 		TRAIT_TOXIMMUNE,
 		TRAIT_GENELESS,
@@ -17,6 +17,8 @@
 		TRAIT_NOCRITDAMAGE, // We do our own handling of crit damage.
 		TRAIT_ROBOTIC_DNA_ORGANS,
 		TRAIT_SYNTHETIC,
+		TRAIT_GENELESS, //M13 change
+		TRAIT_NOBLOOD, //M13 change
 	)
 
 	changesource_flags = MIRROR_BADMIN | WABBAJACK | MIRROR_MAGIC | MIRROR_PRIDE | ERT_SPAWN | RACE_SWAP | SLIME_EXTRACT
@@ -43,8 +45,8 @@
 		BODY_ZONE_R_LEG = /obj/item/bodypart/leg/right/synth,
 	)
 	digitigrade_customization = DIGITIGRADE_OPTIONAL
-	coldmod = 1.2
-	heatmod = 2 // TWO TIMES DAMAGE FROM BEING TOO HOT?! WHAT?! No wonder lava is literal instant death for us.
+	coldmod = 1 //M13 change
+	heatmod = 1 //M13 change
 	siemens_coeff = 1 // Puts you in deep crit and near death but not outright dead
 	/// The innate action that synths get, if they've got a screen selected on species being set.
 	var/datum/action/innate/monitor_change/screen
