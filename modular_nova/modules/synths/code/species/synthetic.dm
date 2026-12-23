@@ -17,8 +17,6 @@
 		TRAIT_NOCRITDAMAGE, // We do our own handling of crit damage.
 		TRAIT_ROBOTIC_DNA_ORGANS,
 		TRAIT_SYNTHETIC,
-		TRAIT_GENELESS, //M13 edit
-		TRAIT_NOBLOOD, //M13 edit
 		TRAIT_RESISTCOLD, //M13 edit
 	)
 
