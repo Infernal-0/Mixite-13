@@ -44,8 +44,8 @@
 		BODY_ZONE_R_LEG = /obj/item/bodypart/leg/right/synth,
 	)
 	digitigrade_customization = DIGITIGRADE_OPTIONAL
-	coldmod = 1 //M13 edit
-	heatmod = 1 //M13 edit
+	coldmod = 1 //M13 EDIT - ORIGINAL: coldmod = 1.2
+	heatmod = 1 //M13 EDIT - ORIGINAL: heatmod = 2 // TWO TIMES DAMAGE FROM BEING TOO HOT?! WHAT?! No wonder lava is literal instant death for us.
 	siemens_coeff = 1 // Puts you in deep crit and near death but not outright dead
 	/// The innate action that synths get, if they've got a screen selected on species being set.
 	var/datum/action/innate/monitor_change/screen
